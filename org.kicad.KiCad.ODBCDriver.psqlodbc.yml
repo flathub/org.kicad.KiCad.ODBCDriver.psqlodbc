@@ -53,8 +53,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/postgresql-interfaces/psqlodbc.git
-        commit: cc1572048341f47224c5892101cf758e180f718a
-        tag: REL-18_00_0009
+        commit: 200118da20fb62e7143ead56b74302079dd017c7
+        tag: REL-18_00_0010
         x-checker-data:
           is-main-source: true
           type: git
